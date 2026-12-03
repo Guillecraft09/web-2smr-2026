@@ -1,0 +1,106 @@
+body{							/* Ponemos la configuracion a la etiqueta <body> */
+	font-family: sans-serif;
+	background-color: #f4f1ea;
+}
+
+.tarjeta{
+	text-align: justify;
+	border: 2px #2e7d32 solid;
+	width: 600px;
+	padding: 20px;
+	background-color: white;
+	position: relative;
+	margin-left: 33%;
+}
+
+.etiqueta{
+	color: lightgray;
+	background-color: orange;
+	padding: 7px;
+	height: 10px;
+	float: right;
+}
+
+.foto{
+	border: 3px solid;
+	width: 180px;
+	float: left;
+	margin-right: 15px;
+}
+
+h1{						/* Ponemos que el <h1> se quede en el medio de la páguina y tenga ese color */
+	text-align: center;
+	color: #1b5e20;
+}
+
+.subtitulo{
+	text-align: center;
+	color: ;
+}
+
+/* Ponemos el color verde a los puntos y el texto de todo el <lu> */
+ul li{
+	color: #1b5e20;
+}
+
+ul li a{
+	color: #1b5e20;
+}
+
+.zona{
+	color: #1b5e20;
+	padding: 10px;
+	border: 2px dashed #1b5e20;
+	height: 200px;
+}
+
+.caja1{
+	border: 1px solid green;
+	position: static;
+	width: 120px;
+	height: 60px;	
+}
+
+.caja2{
+	border: 1px solid orange;
+	position: relative;
+	width: 120px;
+	height: 60px;
+}
+
+.caja3{
+	border: 1px solid blue;
+	position: absolute;
+	width: 120px;
+	height: 60px;
+}
+
+
+footer{
+	clear: both;
+    position: relative;
+    bottom: 0;
+    background-color: #333333;
+    padding: 25px;
+}
+
+footer p{
+    color: white;
+}
+
+h2:first-child{
+	color: #1b5e20;
+}
+
+.col-izq{
+	float: left;
+	background-color: white;
+	margin-bottom: 10px;
+}
+
+.col-der{
+	float: right;
+	background-color: white;
+	margin-bottom: 10px;
+
+}

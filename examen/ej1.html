@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+  <title>Club Senderista Sierra Norte</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="">
+</head>
+<body>
+  <h1>Club Senderista Sieera Norte</h1>   
+    <ul>
+      <li><a href="#rutas">Rutas</a></li>
+      <li><a href="#calendario">Calendario</a></li>
+      <li><a href="#inscripcion">Inscripción</a></li>
+    </ul>
+  <h2 href="#rutas">Próximas Rutas</h2>   /* Ponemos la imagen */
+    <img src="./img/montana.svg">
+    <p>Paisaje de la Sierra Norte</p>
+
+    <p>1. Ruta del Cares</p>
+    <ul>
+      <li>Hora de salida: 8:00</li>
+      <li>Material: botas de montaña y agua</li>
+    </ul>
+    <p>2.La Pedriza
+    <br>3.Camino Schmid</p>
+  <h2 href="#calendario">Calendario de salida</h2>
+    <table border="1">
+      <caption>Salidas del próximo trimestre</caption>    /* Aqui creamos la tabla */
+    <tr>
+      <th>Ruta</th>
+      <th>Dificultad</th>
+      <th>Fecha</th>
+      <th>Distancia (km)</th>
+    </tr>
+    <tr>
+      <th>Ruta del Cares</th>
+      <th>Media</th>
+      <th>12/12/2026</th>
+      <th>24</th>
+    </tr>
+    <tr>
+      <th>La Pedriza</th>
+      <th>Alta</th>
+      <th>09/01/2027</th>
+      <th>10</th>
+    </tr>
+    <tr>
+      <th>Camino Schmid</th>
+      <th>Baja</th>
+      <th>23/01/2027</th>
+      <th>8</th>
+    </tr>
+    <tr>
+      <th colspan="3">Total de kilómetros</th>
+      <th>42</th>
+    </tr>
+</table>
+<h2 href="#inscripcion">Inscripción</h2>    /* Aquí empezamos el formulario */
+  <p>Datos de inscripción</p>
+  <p><label for="txtNombre">Nombre:</label>
+        <input type="text" id="txtNombre" name="txtNombre" required autofocus></p>
+  <p><label for="Correo">Correo Electrónico</label>
+        <input type="email" name="txtemail" id="txtemail" required></p>
+  <p><label for="sRuta">Ruta elegida:</label>
+        <select id="sRuta" name="sRuta">
+          <option value="RC" selected>Ruta del Cares</option>
+          <option value="LP">La Pedriza</option>
+          <option value="CS">Camino Schmid</option>
+        </select> </p>
+  <p>
+    Nivel:
+          <input type="radio" name="optPrinc" value="P"/> Principiante
+          <input type="radio" name="optInt" value="I"/> Intermedio
+          <input type="radio" name="optExp" value="E"/> Experto
+  </p>
+  <p>
+    Material que necesita:
+          <input type="checkbox" name="chkBastones">
+          <label>Bastones</label>
+          <input type="checkbox" name=chkForntal>
+          <label>Frontal</label>
+  </p>
+  <p>
+  Comentarios:
+    <input type="password" name="Comentario">
+  </p>
+  <p>
+    <input type="checkbox" name="conditions" required>
+          <label>Acepto las condiciones</label>
+  </p>
+  <p>
+      <input type="submit" value="Enviar">
+      <input type="submit" value="Borrar">
+  </p>
+    <footer>                                                                      /* Aquí creamos el footer */
+      <p>@ 2026 Club Senderista Sierra Norte º info@clubsenderista.es</p>
+    </footer>
+</body>
+</html>
