@@ -55,24 +55,6 @@ header nav a:hover{
 	color: #64ffda;
 }
 
-/* 
-.cuadro2{
-	display: flex;
-	flex-direction: column;
-	margin-left: 80px;
-	padding-left: 30px;
-	background-color: white;
-	width: 300px;
-	padding-right: 30px;
-	padding: 30px;
-	border-bottom-left-radius: 20px;
-	border-bottom-right-radius: 20px;
-	border-top-left-radius: 20px;
-	border-top-right-radius: 20px;
-	padding-top: 30px;
-}
-*/
-
 #cuadro2{
 	border: solid pink;
 	background-color: pink;
@@ -196,6 +178,23 @@ section a{
 	justify-content: center;
 }
 
+section a:hover{
+	display: flex;
+	color: white;
+	border: 1px solid #64ffda;
+	background-color: #64ffda;
+	padding: 15px;
+	width: 85px;
+	height: 10px;
+	text-decoration: none;
+	border-bottom-left-radius: 2px;
+	border-bottom-right-radius: 2px;
+	border-top-right-radius: 2px;
+	border-top-left-radius: 2px;
+	align-items: center;
+	justify-content: center;
+}
+
 .textoizq{
 	display: flex;
 	flex-direction: column;
@@ -298,7 +297,7 @@ section a{
 .h2_1{
 	grid-area: h2_1;
 	border-left: 2px solid #64ffda;
-	padding: 5px;
+	padding: 10px;
 	color: white;
 	row-gap: 25px;
 	column-gap: 20px;
